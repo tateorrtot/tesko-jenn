@@ -1,0 +1,13 @@
+name = "Ars Sable"
+filename = "ars_sable-1.21.1-1.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gmQUWgeV/versions/gkI8tyW1/ars_sable-1.21.1-1.3.1.jar"
+hash-format = "sha512"
+hash = "833fb737882ecfbb7ea3d5e9ce785ddd4112f22390eb9b9827f7ef225741057dcfd0f8aeb2673a121e4b44d03b4bc4c58e0898afe83f3663317f2b0cc22922f2"
+
+[update]
+[update.modrinth]
+mod-id = "gmQUWgeV"
+version = "gkI8tyW1"
