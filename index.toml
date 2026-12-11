@@ -1730,11 +1730,6 @@ hash = "e735b472ad5c38359636d5abb84ed1baeb461f72aa19c324c349543823a16188"
 metafile = true
 
 [[files]]
-file = "mods/ars-n-spells.pw.toml"
-hash = "bdc153a6636772ab81ff78a63e7c41a9de4f821a63e02b2ed3317e5dbe377f83"
-metafile = true
-
-[[files]]
 file = "mods/ars-nouveau.pw.toml"
 hash = "ae1b6453c7398ee704bb11888de157b612fb1d3e79eb1f18c9b6d79b7e48e0a9"
 metafile = true
@@ -2132,11 +2127,6 @@ metafile = true
 [[files]]
 file = "mods/create-pattern-schematics.pw.toml"
 hash = "faddfa6807d11014c93bbfd8e543e8843e6d44e53f70d54e0b7e3e95766d2021"
-metafile = true
-
-[[files]]
-file = "mods/create-pipes-n-physics.pw.toml"
-hash = "cd2d476bbd62b2e23e1165b3fefddf69201fc7910ac84eb4d3ce58f3db2d1c13"
 metafile = true
 
 [[files]]
