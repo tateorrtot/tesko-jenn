@@ -2612,6 +2612,11 @@ hash = "1875a28f3eacac18546973d081e0ce0c0e6ce20cb81f75744916aa793ccd0d9e"
 metafile = true
 
 [[files]]
+file = "mods/minecraft-comes-alive-reborn.pw.toml"
+hash = "7c6ef09ca389bff1576630e992e2b988ed405c779267ae795dc5c46773ded37e"
+metafile = true
+
+[[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
 hash = "616a78e83977651454abca863e6ec9766ea4ce8d559269cd4a7d9aa8bf0223aa"
 metafile = true
