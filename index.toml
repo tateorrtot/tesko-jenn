@@ -2133,6 +2133,11 @@ hash = "fec73520a52be1f88a6665d04a37295b28fc62f6b1477b479bf9fe3bb942c4db"
 metafile = true
 
 [[files]]
+file = "mods/create-steam-n-rails-1.21.1.pw.toml"
+hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
+metafile = true
+
+[[files]]
 file = "mods/create-synthetic-pressure.pw.toml"
 hash = "136e981062a886b9efac803aa47b96d7da4b6802141d3a06fd7b89240696cfb4"
 metafile = true
@@ -2439,7 +2444,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris-bonk.pw.toml"
-hash = "fa8ac6e19b3845b641386b8ef6e1b2a139592a9c5faf8aa1c07c2e1ba6e638ac"
+hash = "b724b571e9c17205d5714fef0807e493cd079a99cbe46f70012b0288d2c9c420"
 metafile = true
 
 [[files]]
