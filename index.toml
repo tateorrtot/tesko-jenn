@@ -2433,6 +2433,11 @@ hash = "4a5e7ba2003a7c5df99905c4952c43e011f7b29a7fad9e20457a76a72e92fde2"
 metafile = true
 
 [[files]]
+file = "mods/iris-bonk.pw.toml"
+hash = "fa8ac6e19b3845b641386b8ef6e1b2a139592a9c5faf8aa1c07c2e1ba6e638ac"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
