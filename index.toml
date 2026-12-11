@@ -3013,6 +3013,11 @@ hash = "5e33fbf3bf6648685aaf04b416f33fade22ba486a299b4bb49d0c1ea94e2a08d"
 metafile = true
 
 [[files]]
+file = "mods/veil-bonk.pw.toml"
+hash = "4bcac2b12c0355cc2e8beb0a8056845e12b1503f1ca31cdb61babd9c30607387"
+metafile = true
+
+[[files]]
 file = "mods/vista_tv.pw.toml"
 hash = "4699d6a6192460ce797feb111f3f665e889a532a22cc380888d9dafe99c67160"
 metafile = true
