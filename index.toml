@@ -2590,11 +2590,6 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
-file = "mods/loconautics.pw.toml"
-hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
-metafile = true
-
-[[files]]
 file = "mods/loot-integrations-choicetheorems-overhauled.pw.toml"
 hash = "8a73aa3c594e5dbdfde6d7aa9cda49ab81af358df6f218c8667c9916398e98b4"
 metafile = true
