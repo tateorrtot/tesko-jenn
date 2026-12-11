@@ -1,0 +1,13 @@
+name = "Aki Lib"
+filename = "akilib-mc1.21.1-neoforge-0.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AmR1qyWj/versions/rJZd4gwT/akilib-mc1.21.1-neoforge-0.4.0.jar"
+hash-format = "sha512"
+hash = "9f3f57b8f04ae869bb9a8668cb10b51bafa1b22538bf4f96892c5e8b5cb0b1d878170ab102efc5368dfe3c19edf88bc9cec15b229995dadd0312c26ca06c8f45"
+
+[update]
+[update.modrinth]
+mod-id = "AmR1qyWj"
+version = "rJZd4gwT"

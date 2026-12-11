@@ -1,13 +1,13 @@
 name = "vista"
-filename = "vista-1.21.1-5.5.7-neoforge.jar"
+filename = "vista-1.21.1-6.0.4-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/zuARv1N7/versions/mrDh5q89/vista-1.21.1-5.5.7-neoforge.jar"
+url = "https://cdn.modrinth.com/data/zuARv1N7/versions/FVQ25iWl/vista-1.21.1-6.0.4-neoforge.jar"
 hash-format = "sha512"
-hash = "fa279c2d300fc98dbb65ba4b70b21fd1eefffc3a065b2cfa8fd1703812503611cdde4e81b93635f5b511e3d6921e8eba3dac4f47c256db50a38962064d55dcf1"
+hash = "3535333496c737a33b8f71d5509c53f462dc464a2ed42a9281ff0b97c8fe20055a5c8860a079a921299b3b994fe543a5e4c6b2b1044c0cce47394ddff1460637"
 
 [update]
 [update.modrinth]
 mod-id = "zuARv1N7"
-version = "mrDh5q89"
+version = "FVQ25iWl"

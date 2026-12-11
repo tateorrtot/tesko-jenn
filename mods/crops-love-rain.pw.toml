@@ -1,13 +1,13 @@
 name = "Crops Love Rain"
-filename = "cropsloverain-3.2.1.jar"
+filename = "cropsloverain-3.2.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cRci7UZp/versions/bmqftD2D/cropsloverain-3.2.1.jar"
+url = "https://cdn.modrinth.com/data/cRci7UZp/versions/E1a1mySE/cropsloverain-3.2.2.jar"
 hash-format = "sha512"
-hash = "df4e11530157bd758649c839b767eaa773aa9fc241244ca9d3920b943e217149203e4296f6b5cd4d0953457ee73cead4c5f8a6f4ac0344d4f0baf77b5bb63292"
+hash = "20f5c66e869d1387508fab80c26b6b054d3bb575942ecf4ab52f318daa7457b6a16e7f0e412a2fa68e84991a2b1aa4718e73d8572065fece47e7c1ca032d8636"
 
 [update]
 [update.modrinth]
 mod-id = "cRci7UZp"
-version = "bmqftD2D"
+version = "E1a1mySE"

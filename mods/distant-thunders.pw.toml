@@ -1,13 +1,13 @@
 name = "Distant thunders"
-filename = "distantthunders-mc1.21.1-neoforge-1.1.0.jar"
+filename = "distantthunders-mc1.21.1-neoforge-1.6.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/cY4e8fDt/versions/ijNdD7a1/distantthunders-mc1.21.1-neoforge-1.1.0.jar"
+url = "https://cdn.modrinth.com/data/cY4e8fDt/versions/yRVNrtkq/distantthunders-mc1.21.1-neoforge-1.6.2.jar"
 hash-format = "sha512"
-hash = "9241ad328e51c41e4d71f409bcfb3af22626c27d9dd759acf62bd40527b365a1ab9d62a08485fe27617f2cad72ecae2fe5ad93c27b5eaabc02ae4c1e3b66cb76"
+hash = "2dbeda6d2f9f223d82220285ce90c756f1ae491c7fcb09f0ab7bd65003df6a40923ad4e0891ddbccc151c2b1200fe2682c3545b2b781cb10914a008920b16695"
 
 [update]
 [update.modrinth]
 mod-id = "cY4e8fDt"
-version = "ijNdD7a1"
+version = "yRVNrtkq"

@@ -1,13 +1,13 @@
 name = "tesko-jenn"
 author = "tateorrtot"
-version = "1.3.0"
+version = "1.4.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fe843a11774ab7b72ac963f9a97c8865ce5053ef07da70696975ca94213f2627"
+hash = "53a24688f59fc910d7ea637e6edc531e4ef78f73b40c2c332d220e1cb54b070d"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.259"
+neoforge = "21.1.268"

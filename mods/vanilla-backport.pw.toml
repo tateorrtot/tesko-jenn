@@ -1,8 +1,0 @@
-name = "Vanilla Backport"
-filename = "VanillaBackport-neoforge-1.21.1-1.2.0.2640.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/tateorrtot/tesko-jenn/releases/download/betas-1/VanillaBackport-neoforge-1.21.1-1.2.0.2640.1.jar"
-hash-format = "sha256"
-hash = "ce8f0b709b0cfbca85a08348d413c347b08a5fd7b2f0f3748bd424cd54e68c6c"
