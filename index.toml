@@ -621,6 +621,10 @@ file = "config/create_radar-server.toml"
 hash = "08f7903eaeb4772392a2253149a97fc485bb2dded1891b29dae5c30cd1943834"
 
 [[files]]
+file = "config/create_submarine-client.toml"
+hash = "193248a1ca99dae4aba139011638e42e8c6ce473b66e643e7c8b1c7ede669fec"
+
+[[files]]
 file = "config/createaerophysicsgantry-server.toml"
 hash = "10803c776df57a3b482ae36d31aaa075d5b46f97894f1beec90e3da58a310340"
 
@@ -1047,6 +1051,10 @@ hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
 [[files]]
 file = "config/lithostitched.json"
 hash = "43e35f01fceb40ba4689584c447ae842edf22fe86131f30f5108aae55b1b5ca6"
+
+[[files]]
+file = "config/mca.json"
+hash = "cf3cc781f5cb20637161e157489e6320dc051620ca532525689f7246d054f554"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
