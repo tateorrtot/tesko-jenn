@@ -893,6 +893,10 @@ file = "config/horseman-server.toml"
 hash = "89f779a0828a0740dccbdb9a9d00a09029d56e6f26698c1590e4ca5a37b21967"
 
 [[files]]
+file = "config/iceandfire/iaf-client.json"
+hash = "139c77cbd5c106862de2543f2809de827b8293a0648ec0e786887285ee63ae27"
+
+[[files]]
 file = "config/illagerinvasion-server.toml"
 hash = "8a0b55eb9296f5897140db1adceecb037b7b06aff74cee1a5255e9c3013f942c"
 
