@@ -389,24 +389,12 @@ file = "config/bits_n_bobs-server.toml"
 hash = "893dff0a92483f684c5be7f9a4bb89df6471c244d61bf49941ee2b00de4542b5"
 
 [[files]]
-file = "config/blueprint-client.toml"
-hash = "2459dd80f64e56da7a6259b6a68e29f00130ada136c28c834ba01ecd3485f012"
-
-[[files]]
-file = "config/blueprint-common.toml"
-hash = "251f732f07620eab2bb5e56eb068e39e6d651d26aaa7094f59d090d9ce82ede7"
-
-[[files]]
 file = "config/brewinandchewin-client.toml"
 hash = "8e7861a1c13f1169b024f17922e99eed9e7b2c9799c949c00c51ebda216e56f9"
 
 [[files]]
 file = "config/brewinandchewin-common.toml"
 hash = "47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a"
-
-[[files]]
-file = "config/c2me.toml"
-hash = "bcf514078d8c414efedfee08ac6a9b17ed9c03626c6194d18645a968c3a384e7"
 
 [[files]]
 file = "config/carryon-client.toml"
@@ -621,10 +609,6 @@ file = "config/create_radar-server.toml"
 hash = "08f7903eaeb4772392a2253149a97fc485bb2dded1891b29dae5c30cd1943834"
 
 [[files]]
-file = "config/create_submarine-client.toml"
-hash = "193248a1ca99dae4aba139011638e42e8c6ce473b66e643e7c8b1c7ede669fec"
-
-[[files]]
 file = "config/createaerophysicsgantry-server.toml"
 hash = "10803c776df57a3b482ae36d31aaa075d5b46f97894f1beec90e3da58a310340"
 
@@ -731,22 +715,6 @@ hash = "9867888efe0d40714c8ba340f7310a7a5b7bcfcc2e31ebb9d299bbae86a68b51"
 [[files]]
 file = "config/dynamic_fps.json"
 hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
-
-[[files]]
-file = "config/dynamictrees-common.toml"
-hash = "b43ef337537453bd26d678001997f974ef4d04b8fdb3cffcebcf4332985a0d49"
-
-[[files]]
-file = "config/dynamictrees-server.toml"
-hash = "91a4f2f34d53ab65bad27273bc8e34d6122205eca1a6670e233d1bb6ce1bdbb3"
-
-[[files]]
-file = "config/dynamictreesplus-common.toml"
-hash = "85e10754a553c8180d9d93132ba47f94616208c4590df6ee81e55ab57c2f72e4"
-
-[[files]]
-file = "config/dynamictreesplus-server.toml"
-hash = "f7a1e1858bf73ecc1a0deff4dba11e1a46991bfc288605ea9221de061d984fba"
 
 [[files]]
 file = "config/ecologics-common.toml"
@@ -865,14 +833,6 @@ file = "config/fzzy_config/keybinds.toml"
 hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
 
 [[files]]
-file = "config/galena_hats.json"
-hash = "c427871edf0f085393425997b7ffcd0c2e54278376dc9f7390619a21bc3264d7"
-
-[[files]]
-file = "config/galosphere-common.toml"
-hash = "411eb40bc5b24496d2523fc9ec041abcbe85ea45153dc6b5f5bb7bb7c4fb1760"
-
-[[files]]
 file = "config/hauntedharvest-common.toml"
 hash = "4d4a102464477f64cb0c5326caf25c53bf11427db1a80e6ce1ec4dadcda3863b"
 
@@ -917,20 +877,8 @@ file = "config/immersive_paintings/common_config.toml"
 hash = "952032c00e3e37dc8193ba24b247ca1066e532186a7cde002c7538cde2b29958"
 
 [[files]]
-file = "config/immersive_weathering-client.toml"
-hash = "f640cf15fd396d9a32ea5b257b7147b07bf5214708109c6412e53b3fd78dad2d"
-
-[[files]]
-file = "config/immersive_weathering-common.toml"
-hash = "820906784e6b330ebba162b7bc6327e4f675c329ad37824b48e4b1739dba88d4"
-
-[[files]]
 file = "config/immersiveui.yaml"
 hash = "2abb8702e36e2745284cb4337508d9e2305ff7bf1d6eebe23bf05de75b3acff6"
-
-[[files]]
-file = "config/integrated_mining-common.toml"
-hash = "142448b9ea124735c99f7d203226f821b8cfc988243552907e4988ff0dc07c6d"
 
 [[files]]
 file = "config/iris-excluded.json"
@@ -1153,10 +1101,6 @@ file = "config/moreculling.toml"
 hash = "db63bd41fae1b92828f13b34b93215549ca167ccf44a4c09d050fe559fa203a5"
 
 [[files]]
-file = "config/mortaar-server.toml"
-hash = "1dfd4a46cc8594feb05ba1f63f65474e50193297912348ae93b682dd399f6600"
-
-[[files]]
 file = "config/naturalist-client.toml"
 hash = "3d626a28c780c6ff977a43d195335c066d48f4c1e4052a51c6339f86e5975791"
 
@@ -1201,10 +1145,6 @@ file = "config/nowheel.json"
 hash = "804a6ac8ecdd21bf40d1b91ad050891f284a580cddc703c2553f3e28824c2a68"
 
 [[files]]
-file = "config/offroad-server.toml"
-hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
-
-[[files]]
 file = "config/packetfixer.properties"
 hash = "578842319e246b5f037a1a701c56c940701d6d3b031d97642a0529a659d5eac7"
 
@@ -1219,14 +1159,6 @@ hash = "d097195a20c1479091dd87d2c71f1b3bbe4a0fd5c4606171b37e52f18f2e56ba"
 [[files]]
 file = "config/pipeorgans-server.toml"
 hash = "8b62d4a3a9310c058521d58987e892026270478d7e63ea214d98a6b72f2722b4"
-
-[[files]]
-file = "config/pipesnphysics-client.toml"
-hash = "be40fa329d516a2db565d4db85b4fd5402fb84b4548bf19555e3b9dbed478fc6"
-
-[[files]]
-file = "config/pipesnphysics-server.toml"
-hash = "00bee5d7f7e81b4e72db7e189c3e93992234e2a6825fd6fb1871a7544c461ec9"
 
 [[files]]
 file = "config/ponder-client.toml"
@@ -1246,7 +1178,7 @@ hash = "6d02d48b7ca791f6765da397d0c07e0ce3a936bf7571d0f6214605ae270cc712"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "34127abaad7013188b1c5ab9007e53d966fe0e00a03291c34d819c980a282834"
+hash = "aed7023f72322e75661b5bba4ddafe403a25767ed3f8fb7b3bd527d5df2c52b5"
 
 [[files]]
 file = "config/quark_ponders-client.toml"
@@ -1345,14 +1277,6 @@ file = "config/sit-server.toml"
 hash = "a55a06cbc90fbdc7e292ad2a5b25328c37e66dc57d5b486e80730dc5b54eab34"
 
 [[files]]
-file = "config/sleep_tight-client.toml"
-hash = "5ec0051227d0883d6ec04cb323d576e1777963176164e7cab7cb058f7652d4fc"
-
-[[files]]
-file = "config/sleep_tight-common.toml"
-hash = "28dd94c930efbc6ce575ce8b439e7e555c5eb55216ad2a0edcdb29bd31f08db0"
-
-[[files]]
 file = "config/sliceanddice-client.toml"
 hash = "3a5b0f383352483c0afb34cad7800ab7757b70d0028e6edbdb4c67b1762b829d"
 
@@ -1419,54 +1343,6 @@ hash = "5cc5b0f1336e3307f346bdbd035c39f4f89fe3df54ceb37d5a879be7cfac7ffb"
 [[files]]
 file = "config/sootychimneys-common.toml"
 hash = "869a0eca9d42df4a4d43c690f9f16c9220a44a8673a509919d8f1eb819c33706"
-
-[[files]]
-file = "config/sound_physics_aeronautics/.spra-config-schema.properties"
-hash = "6cd7b8251d83ee6080772835d37b955bb854f400e52e6fea2740cebf1b3a6ae7"
-
-[[files]]
-file = "config/sound_physics_aeronautics/occlusion.properties"
-hash = "53dfd19e928d61289ef9dfe226a9d723066b073ccc488e7dd6d45f98b5601715"
-
-[[files]]
-file = "config/sound_physics_aeronautics/propeller_occlusion_overrides.properties"
-hash = "8dd1a5e61aa6d34ce98209cccf1b88e8603fc358910da87fec0a60526e406eab"
-
-[[files]]
-file = "config/sound_physics_aeronautics/reflectivity.properties"
-hash = "f27c9c4e53e23b843255f7e8ff2d8e6535305568c063e90a18d4c1a3286432f9"
-
-[[files]]
-file = "config/sound_physics_aeronautics/sound_rates.properties"
-hash = "2957d5e314f7d974e19318af68b4be8e27511f754cdfe5f7d5cf111362df237a"
-
-[[files]]
-file = "config/sound_physics_aeronautics/soundphysics.properties"
-hash = "7bc290bc37a0b53d705accd699891622bd19e16de9013974b4ab15af34cde6fc"
-
-[[files]]
-file = "config/sound_physics_remastered/.spra-config-schema.properties"
-hash = "6cd7b8251d83ee6080772835d37b955bb854f400e52e6fea2740cebf1b3a6ae7"
-
-[[files]]
-file = "config/sound_physics_remastered/occlusion.properties"
-hash = "444b31b3abc6d8d20e791ad38dd1b7df1135031f95260401de597e981acfecd6"
-
-[[files]]
-file = "config/sound_physics_remastered/propeller_occlusion_overrides.properties"
-hash = "644d4eca4353c6285170a5d5c1f5c659ddb9c408cb01d7b84f9a4a99309cf7d8"
-
-[[files]]
-file = "config/sound_physics_remastered/reflectivity.properties"
-hash = "7eae9af11f5ac5af57188f45b1370689ae947cd0ea973c06a0bbf96bb604687e"
-
-[[files]]
-file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "dbfb470def2ebecd08e2d905eb19098df9aa86caf9e41d5a17e42a1750bc04d8"
-
-[[files]]
-file = "config/sound_physics_remastered/soundphysics.properties"
-hash = "a21a7c545b4fe16cd84531d78df044fdda0aea9ad574871385cde515781de287"
 
 [[files]]
 file = "config/sounds/chat.json"
@@ -1665,6 +1541,11 @@ file = "config/zipline.json"
 hash = "91ed15c2784fe68d2758ab21cf769fd4ff52c0c823e098b38464adce6362ae6b"
 
 [[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
+metafile = true
+
+[[files]]
 file = "mods/abridged.pw.toml"
 hash = "7044caba33676aae8761696409c8777a43c966ee2b4ea7de122a1f2a34b03160"
 metafile = true
@@ -1677,6 +1558,11 @@ metafile = true
 [[files]]
 file = "mods/aero_cam_sync.pw.toml"
 hash = "05d7fc1975485e44ed23c67f33d4f691523da2bacef29464f04433154929e6f8"
+metafile = true
+
+[[files]]
+file = "mods/aether.pw.toml"
+hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
 metafile = true
 
 [[files]]
@@ -1745,8 +1631,18 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
+file = "mods/ars-additions.pw.toml"
+hash = "08f46822b355882721807489cbf64a7e8ac03efc1476136e60acbc8dd7dc2880"
+metafile = true
+
+[[files]]
 file = "mods/ars-creo.pw.toml"
 hash = "e735b472ad5c38359636d5abb84ed1baeb461f72aa19c324c349543823a16188"
+metafile = true
+
+[[files]]
+file = "mods/ars-elemental.pw.toml"
+hash = "484295b8e2fc0cd8311a28303b9d06e75ec31e7fbb9241a25e548936eb34a1c8"
 metafile = true
 
 [[files]]
@@ -1892,6 +1788,11 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
@@ -2265,6 +2166,11 @@ hash = "4c16ee75d3b04443e96d854eec79344293963e9f4beaaf8e7215023e8ef53b88"
 metafile = true
 
 [[files]]
+file = "mods/dashpanels.pw.toml"
+hash = "ddf0cd016b63954828035c8d0d104e01a90ea8cec9e7d4c45cfbdf4fcc222b69"
+metafile = true
+
+[[files]]
 file = "mods/death-finder.pw.toml"
 hash = "25847e3dc0eaa34434f53248fd3dc8b8b09c527004db40c00e6ae76df4ba60ef"
 metafile = true
@@ -2292,11 +2198,6 @@ metafile = true
 [[files]]
 file = "mods/dungeons-and-taverns-pillager-outpost-overhaul.pw.toml"
 hash = "e73798f88e6e4fb817c102f64f57fcfd41f271aba703bed8e7b70759356cf246"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-and-taverns-swamp-hut-overhaul.pw.toml"
-hash = "ae0e810f5d824dbf486bce1629ddf3e792529d78147575fd57b6be1a35ab2843"
 metafile = true
 
 [[files]]
@@ -2580,6 +2481,16 @@ hash = "457684159486fddf4466a106290ebe2c4a3d32023535312a25f09bfa7f9a8994"
 metafile = true
 
 [[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
+metafile = true
+
+[[files]]
+file = "mods/let-it-walk.pw.toml"
+hash = "70a0eb5a18960b563c4dd96c9f6f1571c545065838bc0cae0caf933bdd1967e3"
+metafile = true
+
+[[files]]
 file = "mods/linear-bearing.pw.toml"
 hash = "e92248ff7e47d94175ee315550946858967e9f1076653468a1d10a6aa53a4d82"
 metafile = true
@@ -2742,6 +2653,11 @@ metafile = true
 [[files]]
 file = "mods/occultism.pw.toml"
 hash = "8c23e63e94bb05069e27518d72d9671782892fe284f19a250b825e7bafb9d37f"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
 metafile = true
 
 [[files]]
