@@ -2510,6 +2510,11 @@ hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
+file = "mods/irons-artifice.pw.toml"
+hash = "536b76de549036e2dfe6d159d84427eae3a50c7e7466bf181b91deeb21a2ef8f"
+metafile = true
+
+[[files]]
 file = "mods/irons-lib.pw.toml"
 hash = "7b2a2b43fe954008be6c638acb6c10586af817fa56b124b407dc23563b9675c1"
 metafile = true
@@ -2607,6 +2612,11 @@ metafile = true
 [[files]]
 file = "mods/loot-integrations.pw.toml"
 hash = "bb7fdcba7059fac083d4b8f74cfc2f6d5893a19465709424b545cc5982f995b6"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
@@ -2845,6 +2855,11 @@ hash = "f1aab783c14673d62e516fe43887088d1647b125c92c9b9caabd3574169c8d2c"
 metafile = true
 
 [[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
+metafile = true
+
+[[files]]
 file = "mods/river-redux.pw.toml"
 hash = "77de6ea5d3601226a553ce9f5935d23a4b128c580ca48d65a1a11e84174d41e3"
 metafile = true
@@ -2997,6 +3012,11 @@ metafile = true
 [[files]]
 file = "mods/stony-cliffs-are-cool.pw.toml"
 hash = "c1c8e86917c5741d9eda2397fc37ad330f2c29be56eba85cea803621fb29f2b1"
+metafile = true
+
+[[files]]
+file = "mods/structure-layout-optimizer.pw.toml"
+hash = "a84f7b320926970b11a158f1eb734d9b4127188883d20945ed4d33ffe13da7a1"
 metafile = true
 
 [[files]]
