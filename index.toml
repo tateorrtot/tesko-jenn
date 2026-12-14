@@ -65,6 +65,14 @@ file = "config/aeroworks-common.toml"
 hash = "0510d990fdac82c113adff0055c3a3a5bb318a1a0d70d637dbbbe2f955261600"
 
 [[files]]
+file = "config/aether-client.toml"
+hash = "a400e5dc3e7b51ce5955069529821492554a1adbc791067aed82d0106764444c"
+
+[[files]]
+file = "config/aether-startup.toml"
+hash = "d73589c763bf76634a796a80a71a315e00e18366211c402f857f1374cab27faf"
+
+[[files]]
 file = "config/airhop-server.toml"
 hash = "187fdf1903ab90c61bf7b6cc688b016d906328b161400315571dee3f1d742204"
 
@@ -675,6 +683,10 @@ hash = "83e175ed1b88c7cd35d0892e4fcef07efc99105c0c512cb7bdce7154e9f73d78"
 [[files]]
 file = "config/cubes_without_borders.json"
 hash = "f248bc2019d956312c0c18037b84e764947dd200c00a96f45a807624d233010d"
+
+[[files]]
+file = "config/cumulus_menus-client.toml"
+hash = "99a2c92b352b9f14776f5d4319a2677e0ac941c482f489427890c582dbc9e2f4"
 
 [[files]]
 file = "config/curios-client.toml"
