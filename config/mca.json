@@ -18,7 +18,7 @@
   "innArrivalNotification": true,
   "villagerRestockNotification": true,
   "showNotificationsAsChat": false,
-  "giveAdvancementBooks": true,
+  "giveAdvancementBooks": false,
   "immersiveMelodiesChance": 0.05,
   "immersiveMelodiesNamespace": "*",
   "heartsToBeConsideredAsFriend": 40,
@@ -204,7 +204,7 @@
     "#minecraft:dirt"
   ],
   "launchIntoDestiny": false,
-  "allowDestinyCommandOnce": true,
+  "allowDestinyCommandOnce": false,
   "allowDestinyCommandMoreThanOnce": false,
   "allowDestinyTeleportation": true,
   "enablePlayerShaders": true,

@@ -14,7 +14,7 @@ hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "8ea59f6bc9b10358311bec51b623445597b8b62eabbeb5241f01c483cb741092"
+hash = "65a695e53b80aa9430d98929ca77360b605d2d8b185d0da0b2dc1735d8625bbd"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -107,6 +107,10 @@ hash = "88a7589f5f621ab65ccf7445b1553206390ae7e89a99d04e129fdd195bb40feb"
 [[files]]
 file = "config/appleskin-client.toml"
 hash = "7127a276c7305371397053cd8d0833e6825c828850626e4067b9fed1430ed217"
+
+[[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "97b9b2314b196f3bf665622d7f28c506594038ac0b3944d3f96441eeadf46089"
 
 [[files]]
 file = "config/attributefix/galosphere/illager_resistance.json"
@@ -1014,7 +1018,7 @@ hash = "43e35f01fceb40ba4689584c447ae842edf22fe86131f30f5108aae55b1b5ca6"
 
 [[files]]
 file = "config/mca.json"
-hash = "cf3cc781f5cb20637161e157489e6320dc051620ca532525689f7246d054f554"
+hash = "48027a0d2a2c20e925427cb30b85600612601d4133c55f5eab8f5d9ed399f44d"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -1435,6 +1439,10 @@ hash = "f8159cd49fec4f6faefa98cff420db36861d71bba7aaa0a55c898b860da75f09"
 [[files]]
 file = "config/terrablender.toml"
 hash = "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927"
+
+[[files]]
+file = "config/tide/tide_server.json"
+hash = "21637d8c2986c8e786ef18c1cf974f1406127cdf0860122174b2d12dccdee1bf"
 
 [[files]]
 file = "config/tracks-server.toml"
@@ -3060,11 +3068,6 @@ metafile = true
 [[files]]
 file = "mods/wits.pw.toml"
 hash = "86cc50d0858d32dcc3739a610cdcafd32f3cedd2f89bf81a87df7f3346a25760"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-minimap.pw.toml"
-hash = "aba95d9a82a7cedda4c0ce936ead9c764d0ffbc10483f0648d022213df7bb703"
 metafile = true
 
 [[files]]
